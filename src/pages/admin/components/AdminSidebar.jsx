@@ -24,8 +24,8 @@ const menuItems = [
 export default function AdminSidebar() {
   return (
     <aside className="adm-sidebar">
-      {/* 관리자 로고 영역 */}
-      <NavLink to="/admin/calendar" className="adm-brand">
+      {/* 💡 수정 포인트: 사용자가 로고를 클릭하면 유저 홈페이지(Home.jsx)인 "/" 경로로 탈출하도록 변경 */}
+      <NavLink to="/" className="adm-brand">
         <span>W</span>
 
         <div>

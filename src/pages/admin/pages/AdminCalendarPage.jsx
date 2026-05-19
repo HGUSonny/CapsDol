@@ -640,7 +640,7 @@ export default function AdminCalendarPage() {
               }}
             >
               <h3 style={{ margin: "0", fontSize: "18px", fontWeight: "900" }}>
-                신청 상세 심사 서류
+                신청 상세 정보
               </h3>
               <button
                 type="button"
