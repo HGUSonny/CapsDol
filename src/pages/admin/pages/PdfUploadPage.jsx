@@ -1,6 +1,20 @@
 import { useState } from "react";
 import AdminButton from "../components/AdminButton";
-import AdminCard from "../components/AdminCard";
+
+// 기존 AdminCard.jsx를 삭제했기 때문에,
+// 이 페이지 안에서만 사용할 간단한 카드 컴포넌트를 직접 정의합니다.
+function AdminCard({ title, action, children }) {
+  return (
+    <section className="adm-card">
+      <div className="adm-card-head">
+        <h2>{title}</h2>
+        {action}
+      </div>
+
+      {children}
+    </section>
+  );
+}
 
 export default function PdfUploadPage() {
   const [selectedFile, setSelectedFile] = useState(null);
